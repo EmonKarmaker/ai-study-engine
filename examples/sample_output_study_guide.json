@@ -1,0 +1,79 @@
+{
+  "title": "Study Guide: Introduction to Cells",
+  "subject": "Biology",
+  "outlines": [
+    {
+      "id": 1,
+      "title": "Introduction to Cells",
+      "content": "Understanding the fundamental unit of life",
+      "sub_items": [
+        "Definition of a cell",
+        "Historical discovery",
+        "Importance in biology"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Types of Cells",
+      "content": "Comparing prokaryotic and eukaryotic cells",
+      "sub_items": [
+        "Prokaryotic cell characteristics",
+        "Eukaryotic cell characteristics",
+        "Key differences between types"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Cell Components",
+      "content": "Essential structures found in cells",
+      "sub_items": [
+        "Universal components (membrane, cytoplasm, DNA, ribosomes)",
+        "Eukaryotic organelles",
+        "Plant vs. animal cell differences"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Cell Theory",
+      "content": "The foundational principles of cell biology",
+      "sub_items": [
+        "Development of the theory",
+        "Three main principles",
+        "Modern additions"
+      ]
+    }
+  ],
+  "summary": "Cells are the fundamental building blocks of all living organisms, serving as the basic structural and functional units of life. First discovered by Robert Hooke in 1665, cells come in two main types: prokaryotic cells (found in bacteria and archaea, lacking a membrane-bound nucleus) and eukaryotic cells (found in plants, animals, fungi, and protists, containing a true nucleus and membrane-bound organelles).\n\nAll cells share common components including a plasma membrane, cytoplasm, DNA, and ribosomes. Eukaryotic cells additionally contain specialized organelles such as mitochondria (energy production), endoplasmic reticulum (protein and lipid synthesis), Golgi apparatus (packaging and shipping), and in plant cells, chloroplasts for photosynthesis.\n\nThe Cell Theory, established by Schleiden and Schwann in 1839 and expanded by Virchow in 1855, provides the foundational framework for understanding cellular biology: all living things are composed of cells, the cell is the basic unit of life, and all cells arise from pre-existing cells.",
+  "bullet_takeaways": [
+    "Cells are the smallest units capable of carrying out all life processes",
+    "Robert Hooke discovered cells in 1665 using a microscope",
+    "Prokaryotic cells lack a nucleus; eukaryotic cells have a membrane-bound nucleus",
+    "Mitochondria are the 'powerhouse' of the cell, producing ATP",
+    "Chloroplasts (plant cells only) perform photosynthesis",
+    "All cells have a plasma membrane, cytoplasm, DNA, and ribosomes",
+    "The human body contains approximately 37.2 trillion cells",
+    "Cell Theory states all living things are made of cells that arise from pre-existing cells"
+  ],
+  "key_topics": [
+    {"id": 1, "topic": "Cell Structure", "importance": "high"},
+    {"id": 2, "topic": "Prokaryotic vs Eukaryotic Cells", "importance": "high"},
+    {"id": 3, "topic": "Cell Theory", "importance": "high"},
+    {"id": 4, "topic": "Mitochondria and Energy Production", "importance": "high"},
+    {"id": 5, "topic": "Plasma Membrane Function", "importance": "medium"},
+    {"id": 6, "topic": "Organelle Functions", "importance": "medium"},
+    {"id": 7, "topic": "Historical Discovery of Cells", "importance": "medium"},
+    {"id": 8, "topic": "Plant vs Animal Cells", "importance": "medium"}
+  ],
+  "facts": [
+    {"id": 1, "fact": "The cell was discovered by Robert Hooke in 1665", "category": "History"},
+    {"id": 2, "fact": "The human body contains approximately 37.2 trillion cells", "category": "Human Biology"},
+    {"id": 3, "fact": "Red blood cells live for about 120 days", "category": "Human Biology"},
+    {"id": 4, "fact": "Nerve cells can be over 1 meter long", "category": "Cell Size"},
+    {"id": 5, "fact": "The largest single cell is the ostrich egg", "category": "Cell Size"},
+    {"id": 6, "fact": "Bacteria can reproduce every 20 minutes under ideal conditions", "category": "Cell Reproduction"},
+    {"id": 7, "fact": "Prokaryotic cells are typically 1-5 micrometers in size", "category": "Cell Size"},
+    {"id": 8, "fact": "Eukaryotic cells are typically 10-100 micrometers in size", "category": "Cell Size"},
+    {"id": 9, "fact": "Cell Theory was developed by Schleiden and Schwann in 1839", "category": "History"},
+    {"id": 10, "fact": "Virchow added that all cells come from pre-existing cells in 1855", "category": "History"}
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Cell Biology Fundamentals",
+  "description": "Essential flashcards covering cell structure, types, and key concepts from Introduction to Cells",
+  "flashcards": [
+    {
+      "id": 1,
+      "question": "What is a cell and why is it important?",
+      "answer": "A cell is the basic structural and functional unit of all living organisms. It is the smallest unit that can carry out all life processes, making it the fundamental building block of life."
+    },
+    {
+      "id": 2,
+      "question": "Who discovered cells and in what year?",
+      "answer": "Robert Hooke discovered cells in 1665 while observing cork under a microscope. He named them 'cells' because they reminded him of the small rooms (cells) that monks lived in."
+    },
+    {
+      "id": 3,
+      "question": "What are the two main types of cells?",
+      "answer": "The two main types are prokaryotic cells (lacking a membrane-bound nucleus, found in bacteria and archaea) and eukaryotic cells (having a membrane-bound nucleus, found in plants, animals, fungi, and protists)."
+    },
+    {
+      "id": 4,
+      "question": "What is the function of mitochondria?",
+      "answer": "Mitochondria are the 'powerhouse' of the cell. They produce ATP (energy) through cellular respiration, converting nutrients into usable energy for the cell."
+    },
+    {
+      "id": 5,
+      "question": "What are the three main principles of Cell Theory?",
+      "answer": "1) All living organisms are composed of one or more cells, 2) The cell is the basic unit of structure and function, 3) All cells arise from pre-existing cells."
+    },
+    {
+      "id": 6,
+      "question": "What is the plasma membrane and what does it do?",
+      "answer": "The plasma membrane is a phospholipid bilayer that surrounds all cells. It controls what enters and exits the cell, acting as a selective barrier to maintain the cell's internal environment."
+    },
+    {
+      "id": 7,
+      "question": "What are the key differences between prokaryotic and eukaryotic cells?",
+      "answer": "Prokaryotic cells lack a nucleus (DNA in nucleoid region), are smaller (1-5 micrometers), and lack membrane-bound organelles. Eukaryotic cells have a nucleus, are larger (10-100 micrometers), and contain membrane-bound organelles."
+    },
+    {
+      "id": 8,
+      "question": "What is the function of ribosomes?",
+      "answer": "Ribosomes are cellular structures responsible for protein synthesis. They read genetic instructions (mRNA) and assemble amino acids into proteins."
+    },
+    {
+      "id": 9,
+      "question": "What organelle is found only in plant cells and what is its function?",
+      "answer": "Chloroplasts are found only in plant cells. They are the site of photosynthesis, where light energy is converted into chemical energy (glucose) using carbon dioxide and water."
+    },
+    {
+      "id": 10,
+      "question": "How many cells are in the human body?",
+      "answer": "The human body contains approximately 37.2 trillion cells."
+    }
+  ],
+  "total_count": 10
+}

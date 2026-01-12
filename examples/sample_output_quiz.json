@@ -1,0 +1,62 @@
+{
+  "title": "Cell Biology Quiz",
+  "description": "Test your knowledge of cell structure and function",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Who discovered cells and in what year?",
+      "options": [
+        {"label": "A", "text": "Anton van Leeuwenhoek in 1670", "is_correct": false},
+        {"label": "B", "text": "Robert Hooke in 1665", "is_correct": true},
+        {"label": "C", "text": "Matthias Schleiden in 1839", "is_correct": false},
+        {"label": "D", "text": "Rudolf Virchow in 1855", "is_correct": false}
+      ],
+      "explanation": "Robert Hooke discovered cells in 1665 while observing cork under a microscope. He named them 'cells' because they reminded him of monks' living quarters."
+    },
+    {
+      "id": 2,
+      "question": "Which type of cell lacks a membrane-bound nucleus?",
+      "options": [
+        {"label": "A", "text": "Eukaryotic cell", "is_correct": false},
+        {"label": "B", "text": "Plant cell", "is_correct": false},
+        {"label": "C", "text": "Prokaryotic cell", "is_correct": true},
+        {"label": "D", "text": "Animal cell", "is_correct": false}
+      ],
+      "explanation": "Prokaryotic cells (bacteria and archaea) lack a membrane-bound nucleus. Their DNA is located in a region called the nucleoid."
+    },
+    {
+      "id": 3,
+      "question": "What is the 'powerhouse' of the cell?",
+      "options": [
+        {"label": "A", "text": "Nucleus", "is_correct": false},
+        {"label": "B", "text": "Ribosome", "is_correct": false},
+        {"label": "C", "text": "Golgi apparatus", "is_correct": false},
+        {"label": "D", "text": "Mitochondria", "is_correct": true}
+      ],
+      "explanation": "Mitochondria are called the 'powerhouse' of the cell because they produce ATP through cellular respiration, providing energy for cellular activities."
+    },
+    {
+      "id": 4,
+      "question": "Which organelle is responsible for photosynthesis?",
+      "options": [
+        {"label": "A", "text": "Chloroplast", "is_correct": true},
+        {"label": "B", "text": "Mitochondria", "is_correct": false},
+        {"label": "C", "text": "Endoplasmic reticulum", "is_correct": false},
+        {"label": "D", "text": "Vacuole", "is_correct": false}
+      ],
+      "explanation": "Chloroplasts are found in plant cells and are the site of photosynthesis, where light energy is converted into chemical energy."
+    },
+    {
+      "id": 5,
+      "question": "Approximately how many cells are in the human body?",
+      "options": [
+        {"label": "A", "text": "1 billion", "is_correct": false},
+        {"label": "B", "text": "37.2 trillion", "is_correct": true},
+        {"label": "C", "text": "100 million", "is_correct": false},
+        {"label": "D", "text": "5 billion", "is_correct": false}
+      ],
+      "explanation": "The human body contains approximately 37.2 trillion cells, ranging from tiny red blood cells to nerve cells over 1 meter long."
+    }
+  ],
+  "total_questions": 5
+}
