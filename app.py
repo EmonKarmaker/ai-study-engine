@@ -20,16 +20,24 @@ st.set_page_config(
 )
 
 # =============================================================================
-# CUSTOM CSS
+# CUSTOM CSS - FIXED COLORS
 # =============================================================================
 st.markdown("""
 <style>
-    .stApp { background-color: #FDF6E3; }
-    .main .block-container { padding-top: 2rem; max-width: 1200px; }
+    /* Main background */
+    .stApp { 
+        background-color: #FDF6E3; 
+    }
     
+    .main .block-container { 
+        padding-top: 2rem; 
+        max-width: 1200px; 
+    }
+    
+    /* Purple buttons */
     .stButton > button {
         background: linear-gradient(135deg, #8B7EC8 0%, #6B5CA5 100%);
-        color: white;
+        color: white !important;
         border: none;
         border-radius: 12px;
         padding: 0.75rem 2rem;
@@ -39,18 +47,55 @@ st.markdown("""
     
     .stButton > button:hover {
         background: linear-gradient(135deg, #6B5CA5 0%, #5A4B94 100%);
+        color: white !important;
     }
     
+    /* Feature boxes with visible text */
     .feature-box {
         background: white;
         padding: 1.5rem;
         border-radius: 12px;
         border: 1px solid #E5DDD0;
         margin: 0.5rem 0;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
     }
     
+    .feature-box h4 {
+        color: #2D2D2D !important;
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .feature-box p {
+        color: #555555 !important;
+        font-size: 0.95rem;
+        margin: 0;
+    }
+    
+    /* Title styling */
+    .main-title {
+        color: #6B5CA5 !important;
+        font-size: 2.5rem;
+        font-weight: 700;
+        text-align: center;
+        margin: 1rem 0;
+    }
+    
+    .sub-title {
+        color: #666666 !important;
+        font-size: 1.1rem;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    /* Hide default elements */
     #MainMenu {visibility: hidden;}
     footer {visibility: hidden;}
+    
+    /* Radio buttons in sidebar */
+    .stRadio > label {
+        color: white !important;
+    }
 </style>
 """, unsafe_allow_html=True)
 
@@ -191,6 +236,7 @@ with st.sidebar:
 # HOME PAGE
 # =============================================================================
 if page == "🏠 Home":
+    # Robot mascot
     col1, col2, col3 = st.columns([1, 2, 1])
     with col2:
         st.markdown("""
@@ -212,11 +258,11 @@ if page == "🏠 Home":
         </div>
         """, unsafe_allow_html=True)
     
-    st.markdown("<h1 style='text-align: center;'>My Study Buddy</h1>", unsafe_allow_html=True)
-    st.markdown("<p style='text-align: center; color: #666;'>Turn your notes into flashcards, quizzes, study guides, and fun study games.</p>", unsafe_allow_html=True)
+    # Title
+    st.markdown('<h1 class="main-title">My Study Buddy</h1>', unsafe_allow_html=True)
+    st.markdown('<p class="sub-title">Turn your notes into flashcards, quizzes, study guides, and fun study games.</p>', unsafe_allow_html=True)
     
-    st.markdown("")
-    
+    # Feature cards
     col1, col2 = st.columns(2)
     
     with col1:
