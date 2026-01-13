@@ -1,0 +1,21 @@
+{
+  "input": {
+    "question": "Explain the process of photosynthesis and its importance to life on Earth.",
+    "correct_answer": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in glucose. It occurs in chloroplasts using chlorophyll to capture sunlight. The process takes in carbon dioxide and water, producing glucose and oxygen as byproducts. Photosynthesis is crucial to life on Earth because it produces oxygen for respiration, removes carbon dioxide from the atmosphere, and forms the base of most food chains by creating organic compounds that other organisms consume.",
+    "user_answer": "Photosynthesis is when plants use sunlight to make food. They take in CO2 and water and produce sugar and oxygen. It's important because it gives us oxygen to breathe and plants are food for animals."
+  },
+  "output": {
+    "question": "Explain the process of photosynthesis and its importance to life on Earth.",
+    "user_answer": "Photosynthesis is when plants use sunlight to make food. They take in CO2 and water and produce sugar and oxygen. It's important because it gives us oxygen to breathe and plants are food for animals.",
+    "correct_answer": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in glucose. It occurs in chloroplasts using chlorophyll to capture sunlight. The process takes in carbon dioxide and water, producing glucose and oxygen as byproducts. Photosynthesis is crucial to life on Earth because it produces oxygen for respiration, removes carbon dioxide from the atmosphere, and forms the base of most food chains by creating organic compounds that other organisms consume.",
+    "is_correct": true,
+    "score": 0.75,
+    "feedback": "Your answer demonstrates a good basic understanding of photosynthesis. You correctly identified the key inputs (CO2 and water) and outputs (sugar and oxygen), as well as two important reasons why photosynthesis matters (oxygen production and food chains). However, your answer could be improved by including more specific details about where photosynthesis occurs (chloroplasts) and what captures the light (chlorophyll). Additionally, mentioning carbon dioxide removal from the atmosphere would strengthen your explanation of its importance.",
+    "suggestions": [
+      "Include the location of photosynthesis (chloroplasts in plant cells)",
+      "Mention chlorophyll as the pigment that captures light energy",
+      "Discuss photosynthesis's role in carbon dioxide removal from atmosphere",
+      "Note that algae and some bacteria also perform photosynthesis, not just plants"
+    ]
+  }
+}

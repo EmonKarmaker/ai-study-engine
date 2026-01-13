@@ -1,37 +1,16 @@
 """
-Data models module for AI Study Engine.
+Models Module
+Data models for the Study Buddy application.
 """
 
-from .schemas import (
-    Flashcard,
-    FlashcardSet,
-    QuizOption,
-    QuizQuestion,
-    Quiz,
-    MatchingPair,
-    MatchingGame,
-    OutlineItem,
-    KeyTopic,
-    Fact,
-    StudyGuide,
-    AnswerEvaluation,
-    DifficultyLevel,
-    GenerationConfig
-)
+from .flashcard import Flashcard, FlashcardSet
+from .quiz import QuizQuestion, Quiz
+from .study_guide import StudyGuide
+from .evaluation import Evaluation
 
 __all__ = [
-    "Flashcard",
-    "FlashcardSet",
-    "QuizOption",
-    "QuizQuestion",
-    "Quiz",
-    "MatchingPair",
-    "MatchingGame",
-    "OutlineItem",
-    "KeyTopic",
-    "Fact",
-    "StudyGuide",
-    "AnswerEvaluation",
-    "DifficultyLevel",
-    "GenerationConfig"
+    'Flashcard', 'FlashcardSet',
+    'QuizQuestion', 'Quiz',
+    'StudyGuide',
+    'Evaluation'
 ]

@@ -1,0 +1,46 @@
+{
+  "input": {
+    "content": "The cell is the basic unit of life. All living organisms are composed of cells. There are two main types of cells: prokaryotic and eukaryotic. Prokaryotic cells lack a nucleus, while eukaryotic cells have a membrane-bound nucleus. Bacteria are prokaryotes, while plants and animals are eukaryotes.",
+    "num_questions": 3
+  },
+  "output": {
+    "title": "Cell Biology Quiz",
+    "description": "Test your knowledge of cell basics",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the basic unit of life?",
+        "options": [
+          {"label": "A", "text": "Atom", "is_correct": false},
+          {"label": "B", "text": "Cell", "is_correct": true},
+          {"label": "C", "text": "Molecule", "is_correct": false},
+          {"label": "D", "text": "Tissue", "is_correct": false}
+        ],
+        "explanation": "The cell is considered the basic unit of life because all living organisms are composed of one or more cells."
+      },
+      {
+        "id": 2,
+        "question": "Which type of cell lacks a nucleus?",
+        "options": [
+          {"label": "A", "text": "Eukaryotic", "is_correct": false},
+          {"label": "B", "text": "Animal cell", "is_correct": false},
+          {"label": "C", "text": "Prokaryotic", "is_correct": true},
+          {"label": "D", "text": "Plant cell", "is_correct": false}
+        ],
+        "explanation": "Prokaryotic cells lack a membrane-bound nucleus, unlike eukaryotic cells which have a defined nucleus."
+      },
+      {
+        "id": 3,
+        "question": "Which organisms are classified as prokaryotes?",
+        "options": [
+          {"label": "A", "text": "Plants", "is_correct": false},
+          {"label": "B", "text": "Animals", "is_correct": false},
+          {"label": "C", "text": "Fungi", "is_correct": false},
+          {"label": "D", "text": "Bacteria", "is_correct": true}
+        ],
+        "explanation": "Bacteria are prokaryotes because they lack a membrane-bound nucleus and other membrane-bound organelles."
+      }
+    ],
+    "total_questions": 3
+  }
+}

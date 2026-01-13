@@ -1,0 +1,64 @@
+{
+  "input": {
+    "subject": "Biology",
+    "content": "The human digestive system breaks down food into nutrients that the body can absorb. It begins in the mouth where teeth mechanically break down food and saliva starts chemical digestion of carbohydrates. The esophagus transports food to the stomach through peristalsis. The stomach uses hydrochloric acid and pepsin to digest proteins. The small intestine is where most nutrient absorption occurs, aided by villi and microvilli. The large intestine absorbs water and forms feces. The liver produces bile to emulsify fats, while the pancreas secretes digestive enzymes."
+  },
+  "output": {
+    "title": "Study Guide: Human Digestive System",
+    "subject": "Biology",
+    "outlines": [
+      {
+        "id": 1,
+        "title": "Overview of Digestion",
+        "content": "The digestive system breaks down food into absorbable nutrients through mechanical and chemical processes.",
+        "sub_items": [
+          "Mechanical digestion: physical breakdown of food",
+          "Chemical digestion: enzymatic breakdown of molecules",
+          "Absorption: uptake of nutrients into bloodstream"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Organs of the Digestive System",
+        "content": "Food travels through multiple organs, each with specific functions.",
+        "sub_items": [
+          "Mouth: mechanical breakdown and carbohydrate digestion",
+          "Esophagus: transport via peristalsis",
+          "Stomach: protein digestion with acid and pepsin",
+          "Small intestine: main site of absorption",
+          "Large intestine: water absorption and feces formation"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Accessory Organs",
+        "content": "The liver and pancreas support digestion without food passing through them.",
+        "sub_items": [
+          "Liver: produces bile for fat emulsification",
+          "Pancreas: secretes digestive enzymes"
+        ]
+      }
+    ],
+    "summary": "The human digestive system is a complex series of organs working together to convert food into energy and nutrients. The process begins in the mouth with mechanical breakdown by teeth and chemical digestion of carbohydrates by salivary amylase. Food then travels through the esophagus to the stomach, where hydrochloric acid and pepsin break down proteins.\n\nThe small intestine is the primary site of nutrient absorption, featuring villi and microvilli that increase surface area. The large intestine completes the process by absorbing water and forming waste. Accessory organs like the liver (producing bile) and pancreas (secreting enzymes) play crucial supporting roles in digestion.",
+    "bullet_takeaways": [
+      "Digestion involves both mechanical and chemical processes",
+      "The small intestine is the main absorption site",
+      "Villi and microvilli increase absorption surface area",
+      "The liver produces bile for fat digestion",
+      "The pancreas secretes digestive enzymes"
+    ],
+    "key_topics": [
+      {"id": 1, "topic": "Peristalsis", "importance": "high"},
+      {"id": 2, "topic": "Villi and Microvilli", "importance": "high"},
+      {"id": 3, "topic": "Enzyme Functions", "importance": "high"},
+      {"id": 4, "topic": "Bile Production", "importance": "medium"},
+      {"id": 5, "topic": "Hydrochloric Acid", "importance": "medium"}
+    ],
+    "facts": [
+      {"id": 1, "fact": "The small intestine is about 20 feet long", "category": "Anatomy"},
+      {"id": 2, "fact": "Saliva contains amylase which digests carbohydrates", "category": "Enzymes"},
+      {"id": 3, "fact": "The stomach has a pH of 1.5-3.5 due to hydrochloric acid", "category": "Chemistry"},
+      {"id": 4, "fact": "Bile is stored in the gallbladder", "category": "Organs"}
+    ]
+  }
+}

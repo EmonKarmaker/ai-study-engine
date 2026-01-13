@@ -1,19 +1,8 @@
 """
-Utility functions module.
+Utilities Module
+Helper functions for the Study Buddy application.
 """
 
-from .helpers import (
-    extract_text_from_file,
-    clean_text,
-    truncate_text,
-    validate_content,
-    format_for_display
-)
+from .json_parser import extract_json
 
-__all__ = [
-    "extract_text_from_file",
-    "clean_text",
-    "truncate_text",
-    "validate_content",
-    "format_for_display"
-]
+__all__ = ['extract_json']

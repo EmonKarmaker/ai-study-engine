@@ -1,0 +1,38 @@
+{
+  "input": {
+    "content": "Photosynthesis is the process by which plants convert light energy into chemical energy. It occurs in the chloroplasts, specifically using chlorophyll to capture light. The process produces glucose and oxygen from carbon dioxide and water. The light-dependent reactions occur in the thylakoid membranes, while the Calvin cycle takes place in the stroma.",
+    "num_flashcards": 5
+  },
+  "output": {
+    "title": "Photosynthesis Basics",
+    "description": "Key concepts about photosynthesis in plants",
+    "flashcards": [
+      {
+        "id": 1,
+        "question": "What is photosynthesis?",
+        "answer": "Photosynthesis is the process by which plants convert light energy into chemical energy."
+      },
+      {
+        "id": 2,
+        "question": "Where does photosynthesis occur in plant cells?",
+        "answer": "Photosynthesis occurs in the chloroplasts."
+      },
+      {
+        "id": 3,
+        "question": "What pigment captures light during photosynthesis?",
+        "answer": "Chlorophyll captures light during photosynthesis."
+      },
+      {
+        "id": 4,
+        "question": "What are the products of photosynthesis?",
+        "answer": "The products of photosynthesis are glucose and oxygen."
+      },
+      {
+        "id": 5,
+        "question": "Where do the light-dependent reactions occur?",
+        "answer": "The light-dependent reactions occur in the thylakoid membranes."
+      }
+    ],
+    "total_count": 5
+  }
+}

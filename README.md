@@ -1,78 +1,320 @@
-# 🤖 My Study Buddy - AI Study Engine
+# 🤖 AI Study Engine
 
-<p align="center">
-  <img src="assets/logo.png" alt="My Study Buddy Logo" width="200"/>
-</p>
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-ai--study--engine.onrender.com-brightgreen)](https://ai-study-engine.onrender.com/)
+[![Python](https://img.shields.io/badge/Python-3.11.9-blue.svg)](https://www.python.org/downloads/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.28.0+-red.svg)](https://streamlit.io/)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-<p align="center">
-  <strong>An AI-powered study content generation engine for educational platforms</strong>
-</p>
-
-<p align="center">
-  <a href="#features">Features</a> •
-  <a href="#demo">Live Demo</a> •
-  <a href="#installation">Installation</a> •
-  <a href="#usage">Usage</a> •
-  <a href="#architecture">Architecture</a> •
-  <a href="#api">API Reference</a>
-</p>
+An AI-powered study management platform that transforms study materials into interactive learning tools. Built as part of a technical assessment for AI Developer position.
 
 ---
 
-## 🎯 Overview
+## 📋 Table of Contents
 
-**My Study Buddy** is a standalone AI engine designed to generate structured educational content from study materials. The system transforms text, notes, and documents into interactive learning materials including flashcards, quizzes, matching games, and comprehensive study guides.
-
-### Key Highlights
-
-- ✅ **Modular Design** - Easy to extend and customize
-- ✅ **Provider Agnostic** - Supports multiple AI providers (Groq, OpenAI, Google Gemini, HuggingFace)
-- ✅ **Structured Outputs** - Consistent JSON format for easy integration
-- ✅ **Framework Independent** - No backend framework dependencies
-- ✅ **Environment Configuration** - All settings via environment variables
-
----
-
-## 🚀 Live Demo
-
-**[🔗 Try the Live Demo](https://your-deployment-url.streamlit.app)**
+- [Features](#-features)
+- [Live Demo](#-live-demo)
+- [System Requirements](#-system-requirements)
+- [Installation](#-installation)
+- [Configuration](#-configuration)
+- [Usage](#-usage)
+- [Project Structure](#-project-structure)
+- [API Documentation](#-api-documentation)
+- [Input/Output Examples](#-inputoutput-examples)
+- [Deployment](#-deployment)
+- [Technical Details](#-technical-details)
 
 ---
 
 ## ✨ Features
 
-### 1. 🎴 Flashcard Generation
-Generate question-answer pairs from study material for effective memorization.
+### Core AI Features
+
+| Feature | Description | Status |
+|---------|-------------|--------|
+| 🎴 **Flashcard Generation** | Generate question-answer pairs from study content for effective memorization | ✅ |
+| ❓ **Quiz Generation** | Create multiple-choice questions with explanations from any content | ✅ |
+| 📝 **Notes Summarization** | Produce concise summaries from long study notes while preserving key concepts | ✅ |
+| ✅ **Answer Evaluation** | AI-powered feedback on student answers with scoring and suggestions | ✅ |
+| 🔗 **Matching Sprint** | Create term-definition matching games for interactive learning | ✅ |
+| 📖 **Study Guide** | Transform notes into comprehensive, organized study guides | ✅ |
+
+### Additional Features
+
+- 🔐 **User Authentication** - Sign up / Login system with secure password hashing
+- 📤 **File Upload Support** - Upload PDF and TXT files for content extraction
+- ✏️ **Manual Quiz Creation** - Create custom quiz questions manually
+- 🎮 **Interactive Quiz Mode** - Take quizzes with instant scoring and feedback
+- 📊 **Performance Metrics** - Track scores, grades, and improvement suggestions
+- 🎨 **Modern UI** - Clean, responsive design following Figma specifications
+
+---
+
+## 🌐 Live Demo
+
+**Try the app now:** [https://ai-study-engine.onrender.com/](https://ai-study-engine.onrender.com/)
+
+---
+
+## 💻 System Requirements
+
+- **Python:** 3.11.9 (recommended)
+- **Operating System:** Windows, macOS, or Linux
+- **RAM:** 2GB minimum
+- **Internet:** Required for AI API calls
+
+### Dependencies
+
+```txt
+streamlit>=1.28.0
+groq>=0.11.0
+python-dotenv>=1.0.0
+PyPDF2>=3.0.0
+```
+
+---
+
+## 🚀 Installation
+
+### Option 1: Using venv (Recommended)
+
+```bash
+# Clone the repository
+git clone https://github.com/EmonKarmaker/ai-study-engine.git
+cd ai-study-engine
+
+# Create virtual environment with Python 3.11.9
+python -m venv venv
+
+# Activate virtual environment
+# Windows:
+venv\Scripts\activate
+# macOS/Linux:
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
+### Option 2: Using Conda
+
+```bash
+# Create conda environment
+conda create -n study-engine python=3.11.9
+conda activate study-engine
+
+# Clone and install
+git clone https://github.com/EmonKarmaker/ai-study-engine.git
+cd ai-study-engine
+pip install -r requirements.txt
+```
+
+### Option 3: Using pyenv
+
+```bash
+# Install Python 3.11.9
+pyenv install 3.11.9
+pyenv local 3.11.9
+
+# Clone and setup
+git clone https://github.com/EmonKarmaker/ai-study-engine.git
+cd ai-study-engine
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+---
+
+## ⚙️ Configuration
+
+### 1. Create Environment File
+
+Create a `.env` file in the project root:
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+### 2. Get Groq API Key
+
+1. Visit [https://console.groq.com/](https://console.groq.com/)
+2. Sign up or log in
+3. Navigate to **API Keys**
+4. Click **Create API Key**
+5. Copy the key to your `.env` file
+
+### 3. Run the Application
+
+```bash
+streamlit run app.py
+```
+
+The app will open at `http://localhost:8501`
+
+---
+
+## 📖 Usage
+
+### Getting Started
+
+1. **Launch the app** - Run `streamlit run app.py`
+2. **Sign Up / Log In** - Create an account or log in
+3. **Select a feature** - Choose from the sidebar menu
+4. **Input content** - Paste text or upload a file
+5. **Generate** - Click the generate button
+6. **Review results** - View and interact with generated content
+
+### Feature Guide
+
+#### 🎴 Flashcard Generation
+1. Navigate to **Flashcards** in sidebar
+2. Paste your study notes
+3. Select number of flashcards (5-20)
+4. Click **Generate Flashcards**
+5. Review Q&A pairs in expandable cards
+
+#### ❓ Quiz Generation
+1. Navigate to **Quiz** in sidebar
+2. Choose **AI Generate** or **Create Manual**
+3. For AI: Upload content → Configure settings → Generate
+4. For Manual: Add questions one by one
+5. Take the quiz and view your score
+
+#### 📝 Notes Summarization
+1. Navigate to **Notes Summary** in sidebar
+2. Paste long notes or upload PDF/TXT
+3. Click **Generate Summary**
+4. View: Overview, Key Points, Terms, Takeaways
+
+#### ✅ Answer Evaluation
+1. Navigate to **Evaluation** in sidebar
+2. Enter the question
+3. Enter the correct answer
+4. Enter your answer
+5. Click **Evaluate** to get AI feedback
+
+---
+
+## 📁 Project Structure
+
+```
+ai-study-engine/
+├── app.py                 # Main Streamlit application
+├── requirements.txt       # Python dependencies
+├── .env                   # Environment variables (not in repo)
+├── .env.example          # Environment template
+├── .gitignore            # Git ignore rules
+├── Dockerfile            # Docker configuration
+├── README.md             # This file
+├── users.db              # SQLite database (auto-created)
+├── view_users.py         # Database viewer utility
+│
+├── ai_engine/            # AI logic modules
+│   ├── __init__.py
+│   ├── provider.py       # AI provider abstraction
+│   ├── prompts.py        # Prompt templates
+│   └── generator.py      # Content generators
+│
+├── models/               # Data models
+│   ├── __init__.py
+│   ├── flashcard.py      # Flashcard dataclass
+│   ├── quiz.py           # Quiz dataclass
+│   ├── study_guide.py    # Study guide dataclass
+│   └── evaluation.py     # Evaluation dataclass
+│
+├── utils/                # Utility functions
+│   ├── __init__.py
+│   └── json_parser.py    # JSON extraction utilities
+│
+└── examples/             # Input/Output examples
+    ├── flashcard_example.json
+    ├── quiz_example.json
+    ├── study_guide_example.json
+    └── evaluation_example.json
+```
+
+---
+
+## 📡 API Documentation
+
+### AI Provider Interface
+
+The system uses a modular AI provider architecture that can be extended to support multiple backends.
+
+```python
+class AIProvider:
+    def is_configured(self) -> bool:
+        """Check if provider is properly configured"""
+        
+    def generate(self, system_prompt: str, user_prompt: str) -> str:
+        """Generate AI response"""
+        
+    def get_provider_name(self) -> str:
+        """Return provider display name"""
+```
+
+### Current Provider: Groq
+
+- **Model:** `llama-3.3-70b-versatile`
+- **Temperature:** 0.5
+- **Max Tokens:** 4096
+
+### Switching Providers
+
+To add a new provider:
+
+1. Create a new class implementing the `AIProvider` interface
+2. Add configuration check in `is_configured()`
+3. Implement `generate()` method
+4. Update environment variable handling
+
+---
+
+## 📊 Input/Output Examples
+
+### Flashcard Generation
 
 **Input:**
-```text
-The cell is the basic unit of life. All living organisms are made up of cells. 
-Cells contain genetic material (DNA) and can reproduce. There are two main types: 
-prokaryotic cells (no nucleus) and eukaryotic cells (with nucleus).
+```json
+{
+  "content": "Photosynthesis is the process by which plants convert light energy into chemical energy. It occurs in chloroplasts using chlorophyll.",
+  "num_flashcards": 3
+}
 ```
 
 **Output:**
 ```json
 {
-  "title": "Cell Biology Basics",
+  "title": "Photosynthesis Basics",
   "flashcards": [
     {
       "id": 1,
-      "question": "What is the basic unit of life?",
-      "answer": "The cell is the basic unit of life."
+      "question": "What is photosynthesis?",
+      "answer": "The process by which plants convert light energy into chemical energy"
     },
     {
       "id": 2,
-      "question": "What are the two main types of cells?",
-      "answer": "Prokaryotic cells (without nucleus) and eukaryotic cells (with nucleus)."
+      "question": "Where does photosynthesis occur?",
+      "answer": "In the chloroplasts"
+    },
+    {
+      "id": 3,
+      "question": "What pigment is used in photosynthesis?",
+      "answer": "Chlorophyll"
     }
-  ],
-  "total_count": 2
+  ]
 }
 ```
 
-### 2. ❓ Quiz Generation
-Create multiple-choice questions with explanations.
+### Quiz Generation
+
+**Input:**
+```json
+{
+  "content": "The cell is the basic unit of life. Prokaryotic cells lack a nucleus, while eukaryotic cells have one.",
+  "num_questions": 2
+}
+```
 
 **Output:**
 ```json
@@ -81,365 +323,206 @@ Create multiple-choice questions with explanations.
   "questions": [
     {
       "id": 1,
-      "question": "Which type of cell contains a nucleus?",
+      "question": "What is the basic unit of life?",
       "options": [
-        {"label": "A", "text": "Prokaryotic cell", "is_correct": false},
-        {"label": "B", "text": "Eukaryotic cell", "is_correct": true},
-        {"label": "C", "text": "Bacterial cell", "is_correct": false},
-        {"label": "D", "text": "Viral cell", "is_correct": false}
+        {"label": "A", "text": "Atom", "is_correct": false},
+        {"label": "B", "text": "Cell", "is_correct": true},
+        {"label": "C", "text": "Molecule", "is_correct": false},
+        {"label": "D", "text": "Tissue", "is_correct": false}
       ],
-      "explanation": "Eukaryotic cells have a membrane-bound nucleus containing DNA."
+      "explanation": "The cell is the basic unit of life as all organisms are composed of cells."
     }
-  ],
-  "total_questions": 1
-}
-```
-
-### 3. 🔗 Matching Sprint
-Generate term-definition pairs for vocabulary games.
-
-**Output:**
-```json
-{
-  "title": "Cell Vocabulary",
-  "pairs": [
-    {
-      "id": 1,
-      "term": "Nucleus",
-      "definition": "Membrane-bound organelle containing genetic material"
-    },
-    {
-      "id": 2,
-      "term": "Prokaryotic",
-      "definition": "Cell type lacking a membrane-bound nucleus"
-    }
-  ],
-  "total_pairs": 2
-}
-```
-
-### 4. 📖 Study Guide Builder
-Transform notes into organized study guides with outlines, summaries, and key facts.
-
-**Output:**
-```json
-{
-  "title": "Study Guide: Cell Biology",
-  "outlines": [
-    {
-      "id": 1,
-      "title": "Introduction to Cells",
-      "sub_items": ["Definition", "Characteristics", "Types"]
-    }
-  ],
-  "summary": "Cells are the fundamental building blocks of all living organisms...",
-  "bullet_takeaways": [
-    "All living things are made of cells",
-    "Cells contain DNA and can reproduce"
-  ],
-  "key_topics": [
-    {"id": 1, "topic": "Cell Structure", "importance": "high"}
-  ],
-  "facts": [
-    {"id": 1, "fact": "The cell was discovered by Robert Hooke in 1665", "category": "History"}
   ]
 }
 ```
 
-### 5. ✅ Answer Evaluation (Optional)
-Evaluate user answers with scoring and feedback.
+### Notes Summarization
+
+**Input:**
+```json
+{
+  "content": "Long study notes about a topic covering multiple paragraphs with detailed information...",
+  "type": "summarize"
+}
+```
 
 **Output:**
 ```json
 {
-  "question": "What is a cell?",
-  "user_answer": "The basic unit of life",
-  "correct_answer": "The cell is the basic structural and functional unit of all living organisms",
+  "title": "Summary",
+  "overview": "Brief 2-3 sentence overview of the main topic",
+  "key_points": [
+    "Key point 1 from the content",
+    "Key point 2 from the content",
+    "Key point 3 from the content"
+  ],
+  "terms": [
+    {"term": "Important Term", "definition": "What it means in context"}
+  ],
+  "takeaways": [
+    "Main insight 1",
+    "Main insight 2"
+  ]
+}
+```
+
+### Answer Evaluation
+
+**Input:**
+```json
+{
+  "question": "What is photosynthesis?",
+  "correct_answer": "Photosynthesis is the process by which plants convert light energy into chemical energy stored in glucose.",
+  "user_answer": "Plants use sunlight to make food."
+}
+```
+
+**Output:**
+```json
+{
   "is_correct": true,
-  "score": 0.85,
-  "feedback": "Good answer! You correctly identified that cells are the basic unit of life.",
-  "suggestions": ["Consider mentioning both structural and functional aspects"]
+  "score": 0.75,
+  "feedback": "Your answer captures the basic concept but lacks detail about the chemical energy conversion.",
+  "suggestions": [
+    "Mention that the energy is stored as glucose",
+    "Include that it occurs in chloroplasts"
+  ]
 }
 ```
 
 ---
 
-## 📦 Installation
+## 🚢 Deployment
 
-### Prerequisites
-- Python 3.9+
-- pip package manager
+### Deploy to Render
 
-### Steps
+1. Push code to GitHub
+2. Go to [render.com](https://render.com)
+3. Create new **Web Service**
+4. Connect your GitHub repository
+5. Configure:
+   - **Build Command:** `pip install -r requirements.txt`
+   - **Start Command:** `streamlit run app.py --server.port $PORT --server.address 0.0.0.0`
+6. Add environment variable: `GROQ_API_KEY`
+7. Deploy!
 
-1. **Clone the repository**
+### Deploy with Docker
+
 ```bash
-git clone https://github.com/yourusername/ai-study-engine.git
-cd ai-study-engine
+# Build image
+docker build -t ai-study-engine .
+
+# Run container
+docker run -p 8501:8501 -e GROQ_API_KEY=your_key ai-study-engine
 ```
 
-2. **Create virtual environment**
-```bash
-python -m venv venv
-source venv/bin/activate  # Linux/Mac
-# or
-venv\Scripts\activate     # Windows
-```
-
-3. **Install dependencies**
-```bash
-pip install -r requirements.txt
-```
-
-4. **Configure environment**
-```bash
-cp .env.example .env
-# Edit .env and add your API key
-```
-
-5. **Run the application**
-```bash
-streamlit run app.py
-```
-
----
-
-## ⚙️ Configuration
-
-### Environment Variables
-
-| Variable | Description | Required |
-|----------|-------------|----------|
-| `GROQ_API_KEY` | Groq API key (recommended) | One of these |
-| `OPENAI_API_KEY` | OpenAI API key | One of these |
-| `GOOGLE_API_KEY` | Google Gemini API key | One of these |
-| `HUGGINGFACE_API_KEY` | HuggingFace API key | One of these |
-| `AI_PROVIDER` | Force specific provider | Optional |
-| `GROQ_MODEL` | Groq model name | Optional |
-| `OPENAI_MODEL` | OpenAI model name | Optional |
-| `GOOGLE_MODEL` | Gemini model name | Optional |
-
-### Getting API Keys
-
-| Provider | Free Tier | Get Key |
-|----------|-----------|---------|
-| **Groq** | ✅ Yes | [console.groq.com](https://console.groq.com/) |
-| **OpenAI** | ❌ No | [platform.openai.com](https://platform.openai.com/) |
-| **Google Gemini** | ✅ Yes | [makersuite.google.com](https://makersuite.google.com/app/apikey) |
-| **HuggingFace** | ✅ Yes | [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens) |
-
----
-
-## 🏗️ Architecture
-
-```
-ai-study-engine/
-├── ai_engine/                 # Core AI module
-│   ├── __init__.py
-│   ├── providers/             # AI provider implementations
-│   │   ├── __init__.py
-│   │   ├── base.py           # Abstract base provider
-│   │   ├── groq_provider.py
-│   │   ├── openai_provider.py
-│   │   ├── gemini_provider.py
-│   │   └── huggingface_provider.py
-│   ├── prompts/               # Prompt templates
-│   │   ├── __init__.py
-│   │   └── templates.py
-│   └── services/              # Business logic services
-│       ├── __init__.py
-│       └── study_services.py
-├── models/                    # Data models
-│   ├── __init__.py
-│   └── schemas.py            # Pydantic schemas
-├── utils/                     # Utility functions
-│   ├── __init__.py
-│   └── helpers.py
-├── app.py                     # Streamlit application
-├── requirements.txt
-├── .env.example
-└── README.md
-```
-
-### Design Principles
-
-1. **Separation of Concerns**
-   - `providers/` - AI model interaction layer
-   - `prompts/` - Prompt engineering layer
-   - `services/` - Business logic layer
-   - `models/` - Data structure definitions
-
-2. **Provider Abstraction**
-   - All providers implement `BaseAIProvider` interface
-   - Easy to add new providers
-   - Runtime provider switching via environment variables
-
-3. **Structured Outputs**
-   - All outputs use Pydantic models
-   - Consistent JSON schema
-   - Validation and serialization built-in
-
----
-
-## 📚 API Reference
-
-### FlashcardService
-
-```python
-from ai_engine.services import FlashcardService
-from models.schemas import DifficultyLevel
-
-service = FlashcardService()
-result = service.generate(
-    content="Your study material here...",
-    num_flashcards=10,
-    difficulty=DifficultyLevel.MEDIUM,
-    additional_instructions="Focus on definitions"
-)
-
-print(result.model_dump_json())
-```
-
-### QuizService
-
-```python
-from ai_engine.services import QuizService
-
-service = QuizService()
-result = service.generate(
-    content="Your study material here...",
-    num_questions=5,
-    difficulty=DifficultyLevel.HARD
-)
-```
-
-### MatchingService
-
-```python
-from ai_engine.services import MatchingService
-
-service = MatchingService()
-result = service.generate(
-    content="Your vocabulary list...",
-    num_pairs=10
-)
-```
-
-### StudyGuideService
-
-```python
-from ai_engine.services import StudyGuideService
-
-service = StudyGuideService()
-result = service.generate(
-    content="Your lecture notes...",
-    subject="Biology"
-)
-```
-
-### EvaluationService
-
-```python
-from ai_engine.services import EvaluationService
-
-service = EvaluationService()
-result = service.evaluate(
-    question="What is photosynthesis?",
-    correct_answer="The process by which plants convert sunlight to energy",
-    user_answer="Plants making food from sunlight"
-)
-```
-
-### Custom Provider
-
-```python
-from ai_engine.providers import get_provider
-
-# Auto-detect provider
-provider = get_provider()
-
-# Or specify provider
-provider = get_provider("groq")
-
-# Use with services
-service = FlashcardService(provider=provider)
-```
-
----
-
-## 🚀 Deployment
-
-### Streamlit Cloud
-
-1. Push to GitHub
-2. Go to [share.streamlit.io](https://share.streamlit.io)
-3. Connect your repository
-4. Add secrets in Streamlit Cloud settings:
-   ```
-   GROQ_API_KEY = "your_key_here"
-   ```
-
-### Render
-
-1. Create new Web Service
-2. Connect GitHub repository
-3. Set build command: `pip install -r requirements.txt`
-4. Set start command: `streamlit run app.py --server.port $PORT`
-5. Add environment variables in Render dashboard
-
-### Docker
+### Dockerfile
 
 ```dockerfile
-FROM python:3.11-slim
+FROM python:3.11.9-slim
+
 WORKDIR /app
+
 COPY requirements.txt .
-RUN pip install -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+
 COPY . .
-CMD ["streamlit", "run", "app.py", "--server.port=8501"]
+
+EXPOSE 8501
+
+CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
 ```
 
 ---
 
-## 🧪 Testing
+## 🔧 Technical Details
 
-```bash
-# Run tests
-python -m pytest tests/
+### Architecture
 
-# Test specific service
-python -c "
-from ai_engine.services import FlashcardService
-service = FlashcardService()
-result = service.generate('Test content about biology...', num_flashcards=3)
-print(result.model_dump_json(indent=2))
-"
 ```
+┌─────────────────────────────────────────────────────────────┐
+│                     Streamlit Frontend                       │
+├─────────────────────────────────────────────────────────────┤
+│  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────────────┐ │
+│  │Flashcard│  │  Quiz   │  │ Summary │  │   Evaluation    │ │
+│  │  Page   │  │  Page   │  │  Page   │  │     Page        │ │
+│  └────┬────┘  └────┬────┘  └────┬────┘  └────────┬────────┘ │
+│       │            │            │                │          │
+│       └────────────┴────────────┴────────────────┘          │
+│                            │                                 │
+│                    ┌───────┴───────┐                        │
+│                    │  AI Provider  │                        │
+│                    │   (Groq API)  │                        │
+│                    └───────┬───────┘                        │
+│                            │                                 │
+│                    ┌───────┴───────┐                        │
+│                    │ JSON Parser   │                        │
+│                    └───────────────┘                        │
+└─────────────────────────────────────────────────────────────┘
+```
+
+### Design Decisions
+
+1. **Modular AI Provider:** Easy to swap AI backends (Groq, OpenAI, Anthropic, etc.)
+2. **JSON Output Format:** All AI responses are structured JSON for reliability
+3. **Environment Variables:** Secure API key management
+4. **SQLite Database:** Lightweight user authentication storage
+5. **Session State:** Streamlit session management for quiz flow
+
+### Security Considerations
+
+- Passwords are hashed using SHA-256
+- API keys stored in environment variables
+- `.env` file excluded from version control
+- Input sanitization for AI prompts
+
+---
+
+## 📝 Assignment Requirements Checklist
+
+### Core AI Features ✅
+- [x] **Flashcard Generation** - Generate Q&A pairs from content
+- [x] **Quiz Generation** - Create MCQ questions with explanations  
+- [x] **Notes Summarization** - Produce concise summaries preserving key concepts
+- [x] **Answer Evaluation** - AI feedback with scoring and suggestions
+
+### System Requirements ✅
+- [x] Modular architecture (separate ai_engine/, models/, utils/)
+- [x] Backend-independent design (switchable AI providers)
+- [x] JSON output format for all AI responses
+- [x] Environment variable configuration (.env support)
+
+### UI Requirements (Figma) ✅
+- [x] Cream background (#FDF6E3)
+- [x] Purple accents (#6B5CA5)
+- [x] Splash screen with robot mascot
+- [x] 3-step onboarding flow
+- [x] Login/Signup screens (both options shown)
+- [x] All feature pages implemented
+- [x] Quiz creation flow (upload → settings → play)
+- [x] Manual quiz creation (Rational View)
+
+### Deployment ✅
+- [x] Dockerfile included
+- [x] requirements.txt with all dependencies
+- [x] Live deployment on Render
+- [x] Comprehensive README documentation
+
+---
+
+## 👤 Author
+
+**Emon Karmaker**
+- GitHub: [@EmonKarmaker](https://github.com/EmonKarmaker)
 
 ---
 
 ## 📄 License
 
-MIT License - see [LICENSE](LICENSE) file for details.
-
----
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open Pull Request
-
----
-
-## 📞 Support
-
-- 📧 Email: support@example.com
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/ai-study-engine/issues)
+This project is licensed under the MIT License.
 
 ---
 
 <p align="center">
-  Made with ❤️ for learners everywhere
+  Made with ❤️ for the AI Study Engine Technical Assessment
 </p>
