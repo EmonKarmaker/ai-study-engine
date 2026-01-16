@@ -1,3 +1,9 @@
+# =============================================================================
+# render.yaml - Render Deployment Configuration
+# =============================================================================
+# Automatic deployment configuration for Render.com
+# =============================================================================
+
 services:
   - type: web
     name: ai-study-engine

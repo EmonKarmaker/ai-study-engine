@@ -1,19 +1,26 @@
+# Git
 .git
 .gitignore
-__pycache__
-*.pyc
-*.pyo
-*.pyd
-.Python
-env
-venv
+
+# Environment
 .env
-.venv
-*.egg-info
-dist
-build
-.pytest_cache
-.mypy_cache
-*.log
-.DS_Store
-Thumbs.db
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Database (will be created fresh)
+*.db
+
+# Docs
+*.md
+!README.md
+
+# Tests
+test_*.py
